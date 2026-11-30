@@ -24,26 +24,27 @@ Most of my development work revolves around turning manual processes and everyda
 | [CollabTivity](https://github.com/jpmichaelz/CollabTivity) | A collaboration platform connecting GitHub development activity with team communication and task management. |
 | [Senda SMS](https://github.com/jpmichaelz) | An SMS gateway project exploring communication between a Laravel API and mobile devices. |
 
-### My toolkit
+### My Toolkit
 
-**Backend**  
+**Backend Development**  
 PHP · Laravel · REST APIs · Eloquent ORM
 
-**Frontend**  
+**Frontend Development**  
 React · TypeScript · JavaScript · Tailwind CSS
 
-**Data**  
+**Databases**  
 MySQL · SQLite
 
 **Development Tools**  
-Git · GitHub · Postman · VS Code
+Git · GitHub · Postman · VS Code · Google Antigravity · OpenCode · ChatGPT
 
-### Currently exploring
+### Currently Exploring
 
-- Better backend architecture and application design
-- API integrations and webhook processing
-- Database optimization and data management
-- Reliable background processing and automation
+- Backend architecture and scalable application design
+- API integrations, webhooks, and asynchronous processing
+- Database optimization and efficient data management
+- Background jobs, queues, and automation
+- AI-assisted development workflows
 
 ### Find me around the web
 
