@@ -2,7 +2,7 @@
 
 **Backend Developer in Progress · 4th Year BSIT Student**
 
-I enjoy working behind the scenes of an application — designing how data moves, how systems communicate, and how different components work together.
+I enjoy turning ideas that come to mind into real, working applications. I'm particularly interested in backend development, where I can continuously explore new concepts, strengthen my problem-solving skills, and deepen my understanding of how systems work behind the scenes. I see every project as an opportunity to experiment, learn something new, and become a better developer.
 
 My primary focus is backend development with **PHP and Laravel**, while also working with React and TypeScript to understand and build complete applications.
 
