@@ -29,8 +29,8 @@ Most of my development work revolves around turning manual processes and everyda
 **Backend Development**  
 PHP · Laravel · REST APIs · Eloquent ORM
 
-**Frontend Development**  
-React · TypeScript · JavaScript · Tailwind CSS
+**Frontend & Mobile Development**  
+React · TypeScript · JavaScript · React Native · Expo · Tailwind CSS · NativeWind
 
 **Databases**  
 MySQL · SQLite
