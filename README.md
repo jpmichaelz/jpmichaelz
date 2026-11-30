@@ -1,54 +1,54 @@
-# Jan Paul Michael M. Dela Cera
+# Jan Paul Delacera
 
-**Backend Developer | 4th Year BSIT Student**
+**Backend Developer in Progress · 4th Year BSIT Student**
 
-Philippines
+I enjoy working behind the scenes of an application — designing how data moves, how systems communicate, and how different components work together.
 
-I build backend systems and practical software applications, with a focus on Laravel, PHP, and REST API development. I also work with modern frontend technologies to build complete and functional applications.
+My primary focus is backend development with **PHP and Laravel**, while also working with React and TypeScript to understand and build complete applications.
 
-## What I work on
+### A bit about my work
 
-- Developing backend systems and RESTful APIs using Laravel and PHP.
-- Designing database structures and application workflows.
-- Building full-stack applications with React and TypeScript.
-- Exploring backend architecture, integrations, and application performance.
+Most of my development work revolves around turning manual processes and everyday problems into structured software solutions.
 
-## Selected Projects
+- Building backend logic, REST APIs, and application workflows.
+- Designing relational databases and managing data efficiently.
+- Integrating frontend applications with backend services.
+- Exploring system architecture, automation, and application integrations.
 
-| Project | Description | Stack |
-|---|---|---|
-| [MEEDO Market System](https://github.com/jpmichaelz/MEEDO-Market-System) | Market management system for vendor, stall, rental, and payment monitoring, with mapping and analytics. | Laravel, React, TypeScript |
-| [PautangBai](https://github.com/jpmichaelz/PautangBai) | Offline-first mobile application for tracking debts, loans, interest, and partial payments. | React Native, SQLite |
-| [CollabTivity](https://github.com/jpmichaelz/CollabTivity) | Developer collaboration platform integrating GitHub activity, team communication, and task management. | Laravel, React, TypeScript |
-| [My Web Portfolio](https://github.com/jpmichaelz/My-Web-Portfolio) | Personal portfolio showcasing my development work and projects. | PHP |
+### Things I've built
 
-## Technical Skills
+| Project | What it does |
+|---|---|
+| [MEEDO Market System](https://github.com/jpmichaelz/MEEDO-Market-System) | A market management platform for vendor, stall, rental, and payment monitoring, with mapping and analytics. |
+| [PautangBai](https://github.com/jpmichaelz/PautangBai) | An offline-first mobile debt tracker for managing loans, interest, payments, and outstanding balances. |
+| [CollabTivity](https://github.com/jpmichaelz/CollabTivity) | A collaboration platform connecting GitHub development activity with team communication and task management. |
+| [Senda SMS](https://github.com/jpmichaelz) | An SMS gateway project exploring communication between a Laravel API and mobile devices. |
 
-**Backend**
+### My toolkit
 
+**Backend**  
 PHP · Laravel · REST APIs · Eloquent ORM
 
-**Frontend**
-
+**Frontend**  
 React · TypeScript · JavaScript · Tailwind CSS
 
-**Database**
-
+**Data**  
 MySQL · SQLite
 
-**Tools & Platforms**
+**Development Tools**  
+Git · GitHub · Postman · VS Code
 
-Git · GitHub · VS Code · Postman
+### Currently exploring
 
-## Areas of Interest
+- Better backend architecture and application design
+- API integrations and webhook processing
+- Database optimization and data management
+- Reliable background processing and automation
 
-- Backend architecture and API development
-- Database design and optimization
-- Application integrations and webhooks
-- Software engineering best practices
+### Find me around the web
 
-## Connect
+[Portfolio](https://jpm-delacera.vercel.app) · [GitHub](https://github.com/jpmichaelz) · [Email](mailto:delacerajanpaul08@gmail.com)
 
-- **Portfolio:** [jpm-delacera.vercel.app](https://jpm-delacera.vercel.app)
-- **Email:** [delacerajanpaul08@gmail.com](mailto:delacerajanpaul08@gmail.com)
-- **GitHub:** [@jpmichaelz](https://github.com/jpmichaelz)
+---
+
+*Building things, understanding how they work, and getting better with every project.*
